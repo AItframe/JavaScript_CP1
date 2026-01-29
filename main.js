@@ -2,21 +2,22 @@
 
 let price = 10000;
 let range = "day";
+let range_ru = ":/"
 
 if (range === "month")
 {
-    range = "месяц";
+    range_ru = "месяц";
 }
 else if (range === "day")
 {
-    range = "день";
+    range_ru = "день";
 }
 else if (range === "week")
 {
-    range = "неделю";
+    range_ru = "неделю";
 }
 
-console.log(price + " Р в " + range);
+console.log(price + " Р в " + range_ru);
 
 
 // Задача 2
